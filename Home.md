@@ -1,6 +1,7 @@
 **TODO**
 
 * Replace `.format()` usages with f-strings
+* Add a debug header which includes a username
 * Simplify configuration
     * Define default input parameters for all cli args in a model
 * Multi-threaded requests
