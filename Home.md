@@ -1,6 +1,5 @@
 **TODO**
 
-* ~~Replace `.format()` usages with f-strings~~ done: https://github.com/sherbie/fuzzerest/pull/3
 * Remove request.send_request return object fields which are redundancies of requests response object
 * Add a debug header which includes a username
 * Simplify configuration
