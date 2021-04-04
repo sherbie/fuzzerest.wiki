@@ -1,6 +1,7 @@
 **TODO**
 
 * Replace `.format()` usages with f-strings
+* Remove request.send_request return object fields which are redundancies of requests response object
 * Add a debug header which includes a username
 * Simplify configuration
     * Define default input parameters for all cli args in a model
