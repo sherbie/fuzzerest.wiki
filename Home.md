@@ -15,3 +15,4 @@
     * Wrap radamsa
     * Mutator interface communicates w/ wrapper
 * Check if radamsa exists, if not, log a warning and use another fuzzing method
+* Create abstraction layer between slack_client and fuzzer
