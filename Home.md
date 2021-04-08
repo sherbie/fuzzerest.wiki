@@ -1,6 +1,5 @@
 **TODO**
 
-* Add a debug header which includes a username
 * Add data validation for input
     * constants
     * expectations
