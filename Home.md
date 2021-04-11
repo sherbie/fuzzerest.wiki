@@ -15,5 +15,4 @@
     * Wrap fuzz-db
     * Wrap type juggler
     * Interfaces should be able to communicate with each other, e.g. one iteration produces output using the type juggler and fuzz-db
-* Check if radamsa exists, if not, log a warning and use another fuzzing method
 * Create abstraction layer between slack_client and fuzzer
