@@ -1,13 +1,7 @@
 **TODO**
 
-* Add data validation for input
-    * constants
-    * expectations
-    * target model
-    * validation happens immediately after a file is loaded
 * Simplify configuration
     * Define default input parameters for all cli args in a model
-    * Results dir should separate test results from others
 * Multi-threaded requests
 * Use jupyter notebook as a ui running from a docker container
 * Genericize mutator to be an interface to any RNG tool
